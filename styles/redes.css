@@ -203,13 +203,6 @@ button {
   gap: 0.45rem;
 }
 
-.profile-memphis-art {
-  inline-size: 100%;
-  max-inline-size: 360px;
-  margin-block-end: -48px;
-  pointer-events: none;
-}
-
 .profile-avatar-wrap {
   position: relative;
   z-index: 1;
