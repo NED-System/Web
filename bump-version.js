@@ -5,6 +5,7 @@ const path = require('path');
 const dirsToScan = [
   './',          // Raíz del proyecto (donde está index.html)
   './pages',     // Carpeta de páginas internas
+  './redes',     // Página de enlaces y redes sociales
   './b/nedleal/aviso-privacidad' // Aviso de Privacidad en Mostrador
 ];
 

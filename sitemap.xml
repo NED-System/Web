@@ -33,6 +33,10 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://ned.com.co/redes/</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://ned.mobi/b/nedleal/aviso-privacidad</loc>
     <priority>0.8</priority>
   </url>
