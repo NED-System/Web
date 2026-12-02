@@ -33,7 +33,7 @@ function createFooter() {
                         <h3>INFORMACIÓN</h3>
                         <ul>
                             <li><a href="${basePath}pages/contacto.html">Formulario de contacto</a></li>
-                            <li><a href="https://linktr.ee/nedleal" target="_blank" rel="noopener noreferrer">Redes sociales</a></li>
+                            <li><a href="${basePath}redes/">Redes sociales</a></li>
                             <li><a href="https://play.google.com/store/apps/details?id=com.nedsystem.movil" target="_blank" rel="noopener noreferrer">Descarga la app Android</a></li>
                             <li><a href="https://apps.apple.com/app/nedleal/id6760373778" target="_blank" rel="noopener noreferrer">Descarga la app iOS</a></li>
                         </ul>
