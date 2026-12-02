@@ -178,8 +178,10 @@
     if (taglineEl && profile.tagline) taglineEl.textContent = profile.tagline;
 
     if (badgesEl) {
+      const badges = profile.badges || [];
       badgesEl.replaceChildren();
-      (profile.badges || []).forEach((badge) => {
+      badgesEl.hidden = badges.length === 0;
+      badges.forEach((badge) => {
         const tone = badge.tone || "yellow";
         const pill = createEl("span", `pill-badge pill-badge--${tone}`, badge.text);
         badgesEl.appendChild(pill);
