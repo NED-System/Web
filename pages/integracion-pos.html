@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Conoce las modalidades de integración POS en NED: Escaneo de Tirilla QR/Barras (desde Plan START) y API Directa v2.2.0 con Multi-Sucursal, pre-validación de bonos/puntos y anulaciones (Planes PRO y ENTERPRISE)." />
+  <meta name="description" content="Conoce las modalidades de integración POS en NED: Escaneo de Tirilla QR/Barras (desde Plan START) y API Directa v2.3.0 con Multi-Sucursal, participación sin registro en Plan de puntos/Sorteo, pre-validación de bonos/puntos y anulaciones (Planes PRO y ENTERPRISE)." />
   <link rel="canonical" href="https://ned.com.co/pages/integracion-pos.html" />
   <meta name="theme-color" content="#C4227D" />
   <link rel="manifest" href="/manifest.json" />
@@ -54,7 +54,7 @@
         <h1>Integración POS: <span class="highlight">Flexibilidad Total</span> para tu Comercio</h1>
         <p class="pos-hero-subtitle">
           Premia a tus clientes, acumula y redime puntos en efectivo, valida bonos por sucursal y genera boletas de sorteo al instante.
-          En NED puedes operar con <strong>Escaneo de Tirilla</strong> en mostrador o conectar tu software mediante <strong>API Directa (v2.2.0)</strong>, o combinar ambos según tu operación.
+          En NED puedes operar con <strong>Escaneo de Tirilla</strong> en mostrador o conectar tu software mediante <strong>API Directa (v2.3.0)</strong>, o combinar ambos según tu operación.
         </p>
 
         <!-- Callout de Flexibilidad Total -->
@@ -161,7 +161,7 @@
                   </li>
                   <li>
                     <span class="pos-step-bullet">3</span>
-                    <span>Ingresa la cédula del cliente, confirma el monto y aplica bonos o puntos en efectivo disponibles en pantalla.</span>
+                    <span>Ingresa la cédula del cliente, confirma el monto y aplica bonos o puntos en efectivo disponibles en pantalla. Si el cliente aún no tiene cuenta en NED, puede acumular puntos o boletas de sorteo solo con su documento.</span>
                   </li>
                   <li>
                     <span class="pos-step-bullet">4</span>
@@ -176,9 +176,9 @@
             </div>
           </div>
 
-          <!-- TARJETA 2: API DIRECTA v2.2.0 -->
+          <!-- TARJETA 2: API DIRECTA v2.3.0 -->
           <div class="pos-method-card featured">
-            <span class="pos-card-badge-top badge-api">PRO &amp; ENTERPRISE • API v2.2.0</span>
+            <span class="pos-card-badge-top badge-api">PRO &amp; ENTERPRISE • API v2.3.0</span>
             <div class="pos-card-header">
               <div class="pos-method-icon-wrap icon-wrap-api">
                 <svg viewBox="0 0 24 24">
@@ -195,7 +195,7 @@
               </div>
 
               <div class="pos-info-block">
-                <h4>Capacidades clave v2.2.0:</h4>
+                <h4>Capacidades clave v2.3.0:</h4>
                 <ul class="pos-daily-steps">
                   <li>
                     <span class="pos-step-bullet">1</span>
@@ -207,7 +207,11 @@
                   </li>
                   <li>
                     <span class="pos-step-bullet">3</span>
-                    <span><strong>Consulta y Anulación (Nota Crédito):</strong> Consulta liquidación final (<span class="pos-code-pill">GET /api/pos/compra/{id}</span>) o anula facturas (<span class="pos-code-pill">POST /api/pos/compra/anular</span>) revirtiendo puntos, boletas, cupones y cancelando encuestas NPS pendientes automáticamente.</span>
+                    <span><strong>Consulta y Anulación (Nota Crédito):</strong> Consulta liquidación final (<span class="pos-code-pill">GET /api/pos/compra/{id}</span>) o anula facturas (<span class="pos-code-pill">POST /api/pos/compra/anular</span>) revirtiendo puntos, boletas (definitivos o pendientes), cupones y cancelando encuestas NPS pendientes automáticamente.</span>
+                  </li>
+                  <li>
+                    <span class="pos-step-bullet">4</span>
+                    <span><strong>Clientes sin registro previo:</strong> Acumula automáticamente <strong>Plan de Puntos</strong> y <strong>Sorteos</strong> solo con el documento del cliente; responde <span class="pos-code-pill">customer_registered</span> y <span class="pos-code-pill">pending_movement_id</span> para que al registrarse en NED reciba sus premios al instante.</span>
                   </li>
                 </ul>
               </div>
@@ -235,7 +239,7 @@
               <tr>
                 <th>Criterio</th>
                 <th>1. Escaneo de Tirilla</th>
-                <th>2. API Directa (v2.2.0)</th>
+                <th>2. API Directa (v2.3.0)</th>
               </tr>
             </thead>
             <tbody>
@@ -263,6 +267,11 @@
                 <td>Bonos, Puntos en Efectivo, Referidos y Sorteos</td>
                 <td>Sí (con validación en pantalla)</td>
                 <td>Sí (pre-validación de bonos/puntos y liquidación por sede)</td>
+              </tr>
+              <tr>
+                <td>Clientes sin cuenta previa en NED</td>
+                <td>Sí — Plan de puntos y Sorteos (se activan al registrarse)</td>
+                <td>Sí — Plan de puntos y Sorteos (se activan al registrarse)</td>
               </tr>
               <tr>
                 <td>Anulaciones / Notas Crédito</td>
@@ -383,6 +392,11 @@
           <div class="pos-faq-item">
             <h4>¿La API Directa demora el cobro o permite anular facturas?</h4>
             <p><strong>No demora el cobro:</strong> responde en <strong>&lt; 20 ms</strong> gracias a Go + Redis 7. Además, si hay una devolución o error en caja, puedes revertir puntos, boletas y cupones (y cancelar encuestas NPS pendientes) con <span class="pos-code-pill">POST /api/pos/compra/anular</span>.</p>
+          </div>
+
+          <div class="pos-faq-item">
+            <h4>¿Un cliente sin cuenta en NED puede acumular puntos o boletas desde el POS?</h4>
+            <p><strong>Sí, para Plan de puntos y Sorteos.</strong> Con solo ingresar su documento (6 a 12 dígitos), NED reserva sus puntos y boletas pendientes por hasta 180 días y los acredita automáticamente cuando se registre con esa misma cédula (en sorteos debe registrarse antes de la fecha del sorteo). Bonos y redención de puntos requieren cuenta activa.</p>
           </div>
         </div>
 
