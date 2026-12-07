@@ -274,6 +274,11 @@
                 <td>Sí — Plan de puntos y Sorteos (se activan al registrarse)</td>
               </tr>
               <tr>
+                <td>Clientes con cuenta en NED que aún no siguen tu sede</td>
+                <td>Seguimiento automático en la sede + Plan de puntos/Sorteos (sin Nuevo Consumidor)</td>
+                <td>Seguimiento automático en la sede (<span class="pos-code-pill">follower_created: true</span>) + Plan de puntos/Sorteos (sin Nuevo Consumidor)</td>
+              </tr>
+              <tr>
                 <td>Anulaciones / Notas Crédito</td>
                 <td>Control en panel</td>
                 <td>Automático vía <span class="pos-code-pill">POST /api/pos/compra/anular</span></td>
@@ -397,6 +402,11 @@
           <div class="pos-faq-item">
             <h4>¿Un cliente sin cuenta en NED puede acumular puntos o boletas desde el POS?</h4>
             <p><strong>Sí, para Plan de puntos y Sorteos.</strong> Con solo ingresar su documento (6 a 12 dígitos), NED reserva sus puntos y boletas pendientes por hasta 180 días y los acredita automáticamente cuando se registre con esa misma cédula (en sorteos debe registrarse antes de la fecha del sorteo). Bonos y redención de puntos requieren cuenta activa.</p>
+          </div>
+
+          <div class="pos-faq-item">
+            <h4>¿Qué pasa si un cliente registrado en NED compra sin seguir todavía a mi negocio?</h4>
+            <p><strong>La venta se procesa con normalidad y sin límite de seguidores.</strong> El cliente queda vinculado automáticamente como seguidor de la sucursal donde compró, acumulando Plan de puntos y/o boletas de sorteo vigentes (no entra a participar en la dinámica de Nuevo Consumidor).</p>
           </div>
         </div>
 
