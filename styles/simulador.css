@@ -574,6 +574,55 @@
 .text-magenta { color: var(--magenta, #c4227d); }
 .text-yellow { color: #b8860b; }
 
+/* ==========================================================================
+   Aviso Legal / Uso Orientativo
+   ========================================================================== */
+
+.simulador-legal-disclaimer {
+    margin-top: 2.5rem;
+    padding: 1.5rem 1.8rem;
+    background-color: #fff9e6;
+    border: 2.5px solid var(--text-negro, #1d1d1f);
+    border-radius: 16px;
+    box-shadow: 5px 5px 0px var(--text-negro, #1d1d1f);
+    color: var(--text-negro, #1d1d1f);
+}
+
+.simulador-legal-header {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 0.65rem;
+}
+
+.simulador-legal-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background-color: var(--amarillo, #ffcf25);
+    border: 2px solid var(--text-negro, #1d1d1f);
+    color: var(--text-negro, #1d1d1f);
+    flex-shrink: 0;
+}
+
+.simulador-legal-disclaimer h3 {
+    font-family: "Outfit", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 800;
+    margin: 0;
+    color: var(--text-negro, #1d1d1f);
+}
+
+.simulador-legal-disclaimer p {
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: #3d3d3d;
+    margin: 0;
+}
+
 /* Responsive & Mobile Optimization */
 @media (max-width: 768px) {
     .simulador-hero {
@@ -686,6 +735,21 @@
         padding: 0.9rem 1.2rem;
         font-size: 1rem;
     }
+
+    .simulador-legal-disclaimer {
+        margin-top: 1.8rem;
+        padding: 1.15rem 1rem;
+        border-radius: 14px;
+        box-shadow: 4px 4px 0px var(--text-negro, #1d1d1f);
+    }
+
+    .simulador-legal-disclaimer h3 {
+        font-size: 0.98rem;
+    }
+
+    .simulador-legal-disclaimer p {
+        font-size: 0.86rem;
+    }
 }
 
 @media (max-width: 480px) {
@@ -736,5 +800,11 @@
 
     .servilleta-actions {
         display: none !important;
+    }
+
+    .simulador-legal-disclaimer {
+        box-shadow: none;
+        border-width: 1.5px;
+        margin-top: 1.5rem;
     }
 }
