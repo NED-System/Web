@@ -1,152 +1,159 @@
+NED SYSTEM S.A.S.  |  Términos y Condiciones de Uso (Versión Oficial 11.0)
+|<p>**TÉRMINOS Y CONDICIONES DE USO DE LA PLATAFORMA NED**</p><p>NED SYSTEM S.A.S.  |  NIT 901.404.605 – 9  |  Versión Oficial 11.0  |  Diciembre de 2026</p>|
+| :-: |
 
-**TÉRMINOS Y CONDICIONES DE USO DE LA PLATAFORMA NED**
-
-*Versión 8.0 — Actualizada Octubre de 2026*
-
-|**AVISO LEGAL VINCULANTE:** POR FAVOR LEA CUIDADOSAMENTE ESTAS CONDICIONES DEL SERVICIO, YA QUE CONTIENEN LAS REGLAS DE USO DE LA PLATAFORMA WEB Y APLICATIVOS MÓVILES, LA REGULACIÓN DEL SIMULADOR WEB DE PLAN DE PUNTOS Y DESLINDE DE ASESORÍA FINANCIERA, EL MODO OFFLINE, LA RESERVA DE CITAS, LAS DINÁMICAS COMERCIALES, CONDICIONES DE PÉRDIDA IRREVERSIBLE DE BENEFICIOS AL DEJAR DE SEGUIR COMERCIOS, INTEGRACIONES POS, Y LAS OBLIGACIONES DICTADAS POR LA NORMATIVIDAD LEGAL VIGENTE EN LA REPÚBLICA DE COLOMBIA.|
+|**AVISO LEGAL VINCULANTE:** Por favor lea cuidadosamente estas condiciones del servicio. Contienen las reglas de uso de la Plataforma Web, PWA y aplicativos móviles de NED, incluyendo: la regulación de imágenes de productos en vitrina y propiedad intelectual; las prohibiciones estrictas del Chat Interno (abuso, pornografía, drogas, delitos y uso netamente comercial); el Carrito de Compras sin pasarela de pagos; el Simulador Web de Plan de Puntos; el Modo Offline; la Reserva de Citas; las Dinámicas Comerciales (con la responsabilidad exclusiva del Negocio sobre permisos de ley para Sorteos y la pérdida irreversible de beneficios al dejar de seguir comercios); Encuestas NPS; Integraciones POS; y las obligaciones dictadas por la legislación vigente en la República de Colombia.|
 | :- |
 
-Bienvenido(a) a NED, una Plataforma Tecnológica que comprende aplicativos móviles e infraestructura web (en adelante la “Plataforma”), de propiedad exclusiva de NED SYSTEM S.A.S., sociedad comercial legalmente constituida en Colombia, identificada con NIT 901.404.605 – 9, con domicilio principal en el municipio de Sabaneta, Antioquia (en adelante, NED).
+Bienvenido(a) a NED, una Plataforma Tecnológica integral que comprende aplicativos móviles (Android e iOS), entorno web y aplicación web progresiva (PWA) (en adelante, la “Plataforma”), de propiedad exclusiva de NED SYSTEM S.A.S., sociedad comercial legalmente constituida en Colombia, identificada con NIT 901.404.605 – 9, con domicilio principal en el municipio de Sabaneta, Antioquia (en adelante, “NED”).
 
-Usted y todas las personas naturales o jurídicas que utilicen NED, habiéndose o no registrado, se denominarán en este documento de forma genérica como Usuario. El Usuario que hace uso de NED declara conocer, entender y aceptar en su totalidad los presentes Términos y Condiciones de Uso y las Políticas de Tratamiento de Datos Personales.
+Toda persona natural o jurídica que acceda, navegue, se registre o utilice NED, habiéndose o no registrado, se denominará genéricamente “Usuario” (comprendiendo tanto a Consumidores como a Negocios o Comercios). El Usuario declara conocer, entender y aceptar en su totalidad los presentes Términos y Condiciones de Uso y la Política de Tratamiento de Datos Personales. Si el Usuario no acepta cualquiera de estas disposiciones, debe abstenerse de conectarse, acceder o utilizar la Plataforma.
 
-NED está plenamente comprometida con proteger la información del Usuario de acuerdo con la legislación colombiana: Ley 1266 de 2008, Ley 1581 de 2012 (Habeas Data) y su Decreto Reglamentario 1377 de 2013 (Decreto 1074 de 2015), el Estatuto del Consumidor (Ley 1480 de 2011), y demás normas concordantes con el orden público y el comercio electrónico.
-
-**1. DEFINICIONES**
-
-- **Operador de la Plataforma:** NED SYSTEM S.A.S., encargada de la administración operativa, técnica y funcional de la Plataforma.
-- **Plataforma:** Conjunto de herramientas digitales, aplicativos móviles (Android e iOS) y entornos web denominados 'NED', destinados a la intermediación técnica, fidelización y optimización de relaciones comerciales.
-- **Objetivo de la Plataforma:** Funcionar como un canal técnico de intermediación (marketplace) y red social comercial, cuyo propósito es permitir a los Consumidores seguir a sus negocios preferidos, agendar citas, visualizar y compartir su contenido, e incentivar la lealtad comercial a través de dinámicas creadas autónomamente por los Negocios.
-- **Consumidor:** Persona natural (mayor de 18 años) o jurídica que accede de forma gratuita a la Plataforma con el fin de informarse sobre productos, servicios, agendar citas, interactuar dentro de la red social, seguir comercios y participar en las dinámicas comerciales suministradas directamente por el Negocio.
-- **Negocio o Comercio:** Persona natural (mayor de 18 años y comerciante) o jurídica que accede a la Plataforma bajo la modalidad de suscripción paga para publicar portafolios, administrar citas, crear dinámicas de fidelización, gestionar herramientas de seguimiento contable y pautar anuncios.
-- **Usuario:** Término genérico que engloba tanto a Consumidores como a Negocios que interactúan, acceden, se informan o se registran dentro de la Plataforma.
-- **Dinámicas Comerciales:** Actividades autónomas de fidelización, incentivo y mercadeo (Nuevo Consumidor, Sorteos, Plan de Puntos, Referidos, Cumpleaños, 2x1, Anuncios, Descuentos y Alianzas) creadas, parametrizadas y administradas bajo la entera responsabilidad del Negocio a través de la Plataforma.
-- **Recompensas:** Beneficios, premios, descuentos, cupones alfanuméricos, unidades adicionales, boletas de sorteo, puntos virtuales o puntos por efectivo que el Negocio otorga a los Consumidores a través de la Plataforma.
-- **Simulador de Plan de Puntos:** Herramienta interactiva y calculadora web alojada en https://ned.mobi/pages/simulador-plan-puntos.html, diseñada para proveer proyecciones matemáticas estimadas e ilustrativas para la estructuración preliminar de esquemas de puntos.
-- **Modo Offline:** Funcionalidad de contingencia tecnológica que permite la operación asíncrona de los aplicativos móviles ante la indisponibilidad temporal de conexión a internet o datos móviles.
-- **Sistemas POS:** Software de Punto de Venta, Cajas Registradoras o Sistemas ERP de facturación propios del Comercio.
+NED está plenamente comprometida con proteger la información y los derechos del Usuario conforme a la legislación colombiana vigente: Ley 1266 de 2008, Ley 1581 de 2012 (Habeas Data), Decreto Único Reglamentario 1074 de 2015, Estatuto del Consumidor (Ley 1480 de 2011), Ley 23 de 1982, Ley 643 de 2001, Código Penal (Ley 599 de 2000) y demás normas concordantes.
+# **1. DEFINICIONES**
+- **Operador de la Plataforma:** NED SYSTEM S.A.S., sociedad encargada de la administración operativa, técnica y funcional de la Plataforma.
+- **Plataforma:** Conjunto de herramientas digitales, aplicativos móviles (Android e iOS), entorno web y aplicación web progresiva (PWA) denominados “NED”, destinados a la intermediación técnica, comercio conversacional, fidelización y optimización de relaciones comerciales.
+- **Objetivo de la Plataforma:** Funcionar como canal técnico de intermediación (marketplace) y red social comercial que permite a los Consumidores seguir a sus negocios preferidos, gestionar pedidos en carrito, agendar citas, comunicarse por chat y participar en dinámicas comerciales creadas autónomamente por los Negocios.
+- **Consumidor:** Persona natural (mayor de 18 años) o jurídica que accede de forma gratuita a la Plataforma para informarse sobre productos y servicios, gestionar pedidos en carrito, agendar citas, interactuar en la red social y participar en dinámicas comerciales.
+- **Negocio o Comercio:** Persona natural (mayor de 18 años y comerciante) o jurídica que accede a la Plataforma bajo modalidad de suscripción para publicar portafolios de productos o servicios, controlar inventario por sucursal, atender pedidos en chat, administrar citas, crear dinámicas de fidelización, llevar registro de ventas fiadas y operar integraciones POS.
+- **Usuario:** Término genérico que engloba tanto a Consumidores como a Negocios dentro del ecosistema de identidad única de NED.
+- **Carrito de Compras y Comercio Conversacional:** Módulo que permite al Consumidor agrupar productos de un mismo Comercio, solicitar artículos abiertos por cotizar y enviar órdenes de pedido al chat en tiempo real para su confirmación, cotización de domicilio y despacho directo por parte del Comercio, sin pasarela de pagos integrada.
+- **Consumidor Pendiente:** Cliente aún no registrado en la Plataforma a quien un Comercio asigna puntos o boletas en punto de venta mediante su documento de identidad, quedando sus movimientos en espera de vinculación al completar su registro.
+- **Dinámicas Comerciales:** Actividades autónomas de fidelización, incentivo y mercadeo (Nuevo Consumidor, Sorteos, Plan de Puntos, Referidos, Cumpleaños, 2x1, Anuncios, Descuentos y Alianzas) creadas, parametrizadas y administradas bajo la entera responsabilidad del Negocio.
+- **Recompensas:** Beneficios, premios, descuentos, cupones alfanuméricos, boletas de sorteo, puntos virtuales o puntos por efectivo que el Negocio otorga a los Consumidores.
+- **Simulador de Plan de Puntos:** Herramienta interactiva web alojada en https://ned.mobi/pages/simulador-plan-puntos.html, diseñada para proveer proyecciones matemáticas estimadas e ilustrativas.
+- **Modo Offline:** Funcionalidad de contingencia tecnológica que permite la consulta básica y el registro diferido de operaciones en los aplicativos móviles ante la indisponibilidad temporal de conexión a internet.
+- **Sistemas POS:** Software de Punto de Venta, cajas registradoras o sistemas ERP de facturación propios del Comercio.
 - **Datos Personales:** Cualquier información vinculada o que pueda asociarse a una o varias personas naturales determinadas o determinables, conforme a la Ley 1581 de 2012.
-
-**2. OBJETO Y ALCANCE DE LA INTERMEDIACIÓN TECNOLÓGICA**
-
+# **2. OBJETO Y ALCANCE DE LA INTERMEDIACIÓN TECNOLÓGICA**
 Los presentes Términos y Condiciones regulan la autorización de uso que NED otorga a los Usuarios sobre la Plataforma. NED actúa única y exclusivamente como un operador de plataforma de comercio electrónico e intermediario tecnológico en los términos del artículo 53 de la Ley 1480 de 2011.
 
-NED no es productor, comercializador, proveedor, distribuidor, ni agente de los productos, servicios, recompensas o citas exhibidos u ofertados por los Negocios. El contrato de compraventa, la relación de consumo o la prestación efectiva del servicio agendado se perfecciona y ejecuta directamente entre el Consumidor y el Negocio. En consecuencia, NED no tiene control, ni asume responsabilidad alguna por:
+NED no es productor, comercializador, proveedor, distribuidor, transportador ni agente de los productos, servicios, pedidos, recompensas, sorteos o citas exhibidos u ofertados por los Negocios. El contrato de compraventa o prestación de servicios se perfecciona y ejecuta directa y exclusivamente entre el Consumidor y el Negocio. En consecuencia, NED no asume responsabilidad por:
 
-- ` `La calidad, idoneidad, seguridad, garantías, vicios ocultos, cumplimiento de citas o el estado de los productos o servicios ofrecidos por los Negocios.
-- ` `El cumplimiento, entrega, veracidad, modificación, conservación, cancelación o efectividad de las Recompensas prometidas u otorgadas por los Negocios a través de las Dinámicas Comerciales.
+- **Calidad, idoneidad y garantías:** La calidad, seguridad, idoneidad, vicios ocultos, estado físico o cumplimiento de garantías legales de los productos o servicios ofrecidos o entregados por los Negocios.
+- **Entregas y logística:** El despacho, tiempos de envío, costos de domicilio o falta de entrega de los pedidos generados a través del Carrito de Compras o del Chat.
+- **Dinámicas, sorteos y citas:** La entrega, veracidad, stock, legalidad, permisos, modificación, cancelación o efectividad de las Recompensas o Sorteos prometidos, ni el cumplimiento de las citas agendadas.
+# **3. ACEPTACIÓN, IDENTIDAD ÚNICA, SUSCRIPCIONES Y PROTECCIÓN DE MARCA**
+- **Identidad Única con Dualidad de Rol:** La Plataforma opera bajo un esquema de identidad única que permite al Usuario alternar entre el Espacio Consumidor y el Espacio Negocio sin cerrar sesión. El Usuario asume la responsabilidad diferenciada que corresponda al rol desde el cual ejecute cada acción y es único responsable por la custodia confidencial de sus credenciales.
+- **Seguridad de Sesión en Web/PWA:** En la versión Web y PWA, el sistema registra la actividad del Usuario, sincroniza eventos entre pestañas y cierra automáticamente la sesión tras sesenta (60) minutos de inactividad para proteger su cuenta.
+- **Gratuidad para el Consumidor y Planes para el Negocio:** El acceso para el Consumidor es gratuito. El uso de herramientas de administración, catálogos, citas, chat, integración POS y dinámicas comerciales para Negocios está sujeto al pago de una suscripción mensual (Plan Start, Plan Lite, Plan Pro y Plan Enterprise). La mora o falta de pago faculta a NED a suspender o restringir inmediatamente las funciones comerciales avanzadas.
+- **Protección de Marca e Identidad (Username):** Durante el registro comercial, el sistema aplica controles de protección de marca. NED se reserva el derecho de rechazar, bloquear o reasignar nombres de usuario (username) que utilicen términos oficiales reservados, palabras genéricas protegidas o variantes tipográficas engañosas (leetspeak) que puedan inducir a confusión o vulnerar derechos de propiedad industrial de terceros.
+- **Modificaciones a los Términos:** NED podrá actualizar estos Términos y Condiciones en cualquier momento. Los cambios sustanciales serán notificados a través de la Plataforma para su revisión y aceptación. Si el Usuario no está de acuerdo con las modificaciones, podrá cancelar su cuenta.
+# **4. DERECHOS OTORGADOS, PERMISOS Y NOTIFICACIONES PUSH**
+El Usuario autoriza expresamente a NED para:
 
-**3. ACEPTACIÓN, MODELO DE PAGOS Y SUSCRIPCIONES**
+- **Hardware y almacenamiento local:** Utilizar las capacidades de procesamiento y almacenamiento local del dispositivo para la operación técnica y caché de la Plataforma.
+- **Anuncios publicitarios:** Desplegar anuncios publicitarios propios o de socios comerciales en las interfaces de la Plataforma.
+- **Autenticación externa:** Vincular métodos de inicio de sesión de terceros (Google, Apple o Facebook) para agilizar el acceso.
+- **Cámara y geolocalización:** Acceder a la cámara del dispositivo (para lectura de códigos QR promocionales, escaneo de tirillas de compra y carga de imágenes en catálogo o chat) y a la ubicación geográfica (previa autorización en el sistema operativo) para mapear comercios cercanos.
+- **Notificaciones Push y Latencias Técnicas:** Enviar notificaciones emergentes (push) mediante Firebase Cloud Messaging (FCM) sobre mensajes de chat, pedidos, confirmación o recordatorio de citas, saludos de bienvenida y activación de dinámicas. NED no garantiza entrega instantánea libre de latencia, pues depende de redes móviles, conectividad y configuraciones del dispositivo.
+# **5. PROPIEDAD INTELECTUAL, IMÁGENES DE PRODUCTOS Y CONTENIDO DEL USUARIO**
+## **5.1. Propiedad Intelectual de NED**
+El software, código fuente, interfaz gráfica, marca, logotipos, lemas comerciales y demás identificadores de NED son propiedad exclusiva de NED SYSTEM S.A.S. o de sus licenciantes. El uso de la Plataforma no otorga licencia ni cesión de propiedad intelectual al Usuario. Queda prohibido realizar ingeniería inversa, descompilación, scraping, framing, hotlinking, indexación no autorizada o reproducción comercial de los elementos de la Plataforma.
+## **5.2. Imágenes de Productos, Servicios y Excepción de Vitrina del Negocio**
+Los Negocios son autónomos y exclusivamente responsables de todas las imágenes, fotografías, textos y descripciones que carguen en la Plataforma para exhibir sus productos, servicios, perfil comercial, catálogos o anuncios. Al publicar cualquier contenido visual o textual, el Negocio garantiza y declara bajo la gravedad de juramento:
 
-- **Para el Consumidor:** El acceso, uso de la red social, reserva de citas, seguimiento a comercios y visualización de ofertas dentro de la Plataforma es de carácter gratuito.
-- **Para el Negocio:** El uso de las herramientas de gestión, publicación de catálogos, módulo de reserva de citas, uso del chat, integración POS y creación de dinámicas comerciales está sujeto al pago de una suscripción mensual (Plan Start, Plan Lite, Plan PRO o Plan PREMIUM). La falta de pago faculta a NED a suspender o restringir de forma inmediata el acceso a las funciones avanzadas.
+- **Responsabilidad de Autorización Previa:** Es responsabilidad exclusiva del Negocio contar con la autorización previa, expresa y vigente (licencias, cesiones de derechos de autor o permisos de uso de imagen) para publicar cualquier fotografía, diseño gráfico, material publicitario, catálogo de terceros o retrato en la Plataforma.
+- **Excepción de Productos en Vitrina (Fotografías Reales de Inventario Propio):** Únicamente cuando se trate de productos legítimos que el Negocio tenga física y efectivamente disponibles en su vitrina, estantería o establecimiento comercial para la venta al público, el Negocio podrá tomar y exhibir fotografías reales propias de dichos artículos, aun cuando en ellas aparezcan marcas, empaques, logotipos o signos distintivos de los fabricantes, siempre que tal exhibición se realice de buena fe, con fines estrictamente informativos de su inventario real y sin configurar actos de competencia desleal, confusión, asociación indebida o engaño frente al consumidor.
+- **Indemnidad Total a Favor de NED:** El Negocio mantendrá plenamente indemne a NED SYSTEM S.A.S. frente a cualquier reclamación, requerimiento, demanda, multa o litigio interpuesto por terceros, titulares de derechos o autoridades por concepto de infracción a derechos de autor (Ley 23 de 1982, Decisión Andina 351), propiedad industrial (Decisión Andina 486) o derechos de imagen.
+- **Prohibición de Contenido Inapropiado o Ilícito:** Queda terminantemente prohibido cargar en catálogos, perfiles o anuncios contenidos de carácter sexual, pornográfico, obsceno, violento, racista, discriminatorio o ilegal. NED se reserva el derecho de retirar de forma inmediata y sin previo aviso cualquier contenido infractor y suspender o cancelar la cuenta responsable.
+# **6. FUNCIONALIDAD DE CHAT INTERNO Y PREVENCIÓN DE RIESGOS**
+La Plataforma dispone de un canal de mensajería instantánea bidireccional en tiempo real (Chat), con soporte multi-sucursal independiente, para facilitar la comunicación directa entre Consumidores y Negocios.
+## **6.1. Uso Netamente Comercial entre Negocio y Cliente**
+El Chat debe utilizarse única y exclusivamente para tratar asuntos netamente comerciales entre el Negocio y el Cliente: consultas sobre productos o servicios, gestión de cotizaciones y pedidos del Carrito de Compras, coordinación de entregas, agendamiento de citas, dudas sobre dinámicas comerciales y atención al cliente derivada de encuestas NPS. Queda prohibido utilizar el Chat para conversaciones personales ajenas a la relación comercial, proselitismo o actividades extracomerciales.
+## **6.2. Prohibición de Imágenes Abusivas, Pornografía, Drogas y Delitos**
+Queda estricta y terminantemente prohibido enviar, solicitar o compartir a través del Chat (en texto, enlaces, audio o imágenes):
 
-**4. DERECHOS OTORGADOS Y NOTIFICACIONES PUSH**
+- **Imágenes abusivas, pornografía y explotación:** Cualquier imagen, fotografía o archivo multimedia de contenido sexual, pornográfico, obsceno, abusivo, violento, degradante o de explotación (en especial cualquier contenido que involucre o afecte a menores de edad, el cual será reportado de inmediato a las autoridades).
+- **Drogas y sustancias ilícitas:** Cualquier oferta, promoción, cotización, coordinación o intercambio de drogas, estupefacientes, sustancias psicotrópicas ilícitas o productos químicos controlados sin autorización legal.
+- **Delitos y actividades punibles:** La planeación, promoción, facilitación o ejecución de cualquier delito tipificado en el Código Penal Colombiano (Ley 599 de 2000), incluyendo estafas, extorsión, amenazas, trata de personas, armas, contrabando, lavado de activos o comercialización de bienes robados o ilícitos.
+- **Acoso, phishing y spam:** Mensajes intimidatorios, difamatorios o de hostigamiento (incluyendo represalias por calificaciones NPS o cobros de cartera), enlaces maliciosos (phishing), solicitud de claves bancarias o publicidad masiva no solicitada.
+- **Uso indebido de datos compartidos en el Chat:** Si el Consumidor suministra libremente su teléfono o dirección de domicilio en el Chat para coordinar la entrega de un pedido, el Comercio solo podrá usar dicha información para cumplir esa entrega específica, quedando prohibido almacenarla para spam externo, cederla a terceros o usarla en violación de la Ley 1581 de 2012.
+## **6.3. Ausencia de Monitoreo Activo, Bloqueo y Reporte a Autoridades**
+NED opera exclusivamente como proveedor técnico de la infraestructura de mensajería y no monitorea en tiempo real el contenido de las conversaciones privadas. No obstante, ante reportes fundados o detección de imágenes abusivas, pornografía, drogas, delitos, fraude o acoso, NED procederá a suspender o cancelar de forma definitiva la cuenta infractora sin lugar a indemnización, conservará las evidencias digitales pertinentes y podrá poner los hechos en conocimiento de la Fiscalía General de la Nación, Policía Nacional o autoridades competentes. NED no responde por acuerdos privados ni transferencias pactadas directamente por Chat.
+# **7. CARRITO DE COMPRAS, COMERCIO CONVERSACIONAL Y CONTROL DE STOCK**
+La Plataforma habilita un módulo de Carrito de Compras persistente por Comercio, integrado en tiempo real con el Chat para gestionar pedidos de productos, servicios y artículos abiertos por cotizar.
 
-El Usuario autoriza a NED para utilizar capacidades técnicas de procesamiento, hardware, notificaciones push y ubicación del dispositivo con fines operativos. NED no garantiza que las notificaciones push se entreguen de forma instantánea, pues dependen de redes móviles y sistemas operativos.
+- **7.1. Ausencia de Pasarela de Pagos:** NED NO cuenta con pasarela de pagos integrada ni procesa, capta, retiene o garantiza sumas de dinero derivadas de los pedidos realizados en el carrito. Todo pago (contra entrega, efectivo, transferencia o datáfono) se acuerda y ejecuta directamente entre Consumidor y Comercio por fuera de la infraestructura de NED, bajo su exclusiva cuenta y riesgo.
+- **7.2. Ausencia de Servicios Logísticos y Seguimiento:** NED proporciona únicamente el canal tecnológico para conectar a las partes y mostrar estados informativos del pedido. NED NO presta servicios de transporte o domicilio, NO realiza seguimiento logístico a las entregas y NO garantiza horarios de despacho. La entrega oportuna e íntegra es obligación exclusiva del Comercio.
+- **7.3. Calidad, Idoneidad y Cotizaciones Abiertas:** El Comercio responde directa y exclusivamente por la calidad, inocuidad, estado físico, fidelidad frente a las fotografías publicadas y garantías legales de los bienes y servicios entregados, así como por los valores cotizados para artículos abiertos y costos de domicilio informados en el Chat.
+- **7.4. Reglas de Inventario (Stock) y Reserva Atómica:** Añadir productos al Carrito de Compras NO reserva ni bloquea inventario. El descuento atómico de unidades en el stock de la sucursal se ejecuta únicamente en el instante en que el Comercio confirma el pedido dentro de la Plataforma. La veracidad y actualización del stock depende exclusivamente de cada Comercio y sucursal.
+- **7.5. Facultad de Bloqueo por Quejas Reiteradas:** Aunque NED no supervisa entregas ni calidad en punto físico, NED se reserva la facultad discrecional de suspender temporalmente o bloquear de forma definitiva la cuenta de cualquier Comercio que acumule quejas fundadas o reiteradas por pedidos no entregados, incumplimiento de cotizaciones, productos defectuosos o prácticas engañosas, sin lugar a indemnización ni devolución de suscripciones.
+# **8. EXHIBICIÓN DE PORTAFOLIOS Y CATÁLOGOS DE PRODUCTOS Y SERVICIOS**
+Los catálogos permiten a los Comercios exhibir bienes y servicios indicando precios, disponibilidad y clasificación como “Nuevo” o “Usado”. Los precios y existencias están sujetos a actualización por parte del Comercio, quien es único responsable de cualquier discrepancia entre lo exhibido en la aplicación y el establecimiento físico. La clasificación del estado del bien y sus garantías legales corresponden exclusivamente al Comercio.
+# **9. FUNCIONAMIENTO EN MODO OFFLINE Y SINCRONIZACIÓN ASÍNCRONA**
+La Plataforma incorpora un módulo de contingencia denominado “Modo Offline”, que se activa automáticamente en los aplicativos móviles ante la ausencia de conexión a internet.
 
-**5. FUNCIONAMIENTO EN MODO OFFLINE Y SINCRONIZACIÓN ASÍNCRONA**
+- **9.1. Operaciones Permitidas al Negocio:** El Comercio podrá registrar movimientos comerciales básicos y abonos parciales de Ventas Fiadas, los cuales quedarán encolados en la memoria local del dispositivo y se sincronizarán automáticamente con los servidores de NED al restablecerse la conexión.
 
-La Plataforma incorpora un módulo de contingencia denominado 'Modo Offline', que se activa automáticamente en los aplicativos móviles ante la ausencia o pérdida de conexión a internet (red móvil o Wi-Fi).
-
-**5.1. Reglas Operativas para el Negocio en Modo Offline:**
-
-El Comercio podrá registrar movimientos comerciales básicos (tales como montos de compras para control de flujo de caja). Estos registros quedarán almacenados en la memoria local del dispositivo y se transmitirán y actualizarán en los servidores centrales de NED de forma automática una vez se restablezca una conexión a internet estable.
-
-|**CANDADO ANTIFRAUDE EN MODO OFFLINE:** Para garantizar la integridad del sistema, evitar colisiones de datos y prevenir fraudes, queda terminantemente deshabilitado en Modo Offline: (1) El registro, canje o validación de cupones alfanuméricos de descuento; (2) La entrega, asignación o acreditación de puntos virtuales o puntos por efectivo; (3) La emisión o asignación de boletas de participación en sorteos comerciales; y (4) La aplicación de descuentos automáticos atados a dinámicas comerciales. Toda entrega o redención de puntos, bonos, boletas y descuentos exige de forma obligatoria e indelegable conexión a internet activa para su validación atómica en los servidores de NED.|
+|**CANDADO ANTIFRAUDE EN MODO OFFLINE:** Para garantizar la integridad del sistema y prevenir fraudes, queda terminantemente deshabilitado en Modo Offline: (1) el registro, canje o validación de cupones alfanuméricos; (2) la entrega, asignación o acreditación de puntos; (3) la emisión o asignación de boletas de sorteo; y (4) la aplicación de descuentos automáticos de dinámicas. Toda entrega o redención de beneficios exige conexión a internet activa.|
 | :- |
 
-**5.2. Reglas de Consulta para el Consumidor en Modo Offline:**
+- **9.2. Consulta del Consumidor:** El Consumidor podrá consultar desde caché local sus saldos de puntos, premios disponibles, boletas de sorteo y citas reservadas. Esta visualización es meramente informativa con corte a la última sincronización efectiva.
+- **9.3. Exoneración por Pérdida de Datos Locales:** NED no responde por la pérdida de registros encolados offline si el dispositivo es formateado, reiniciado de fábrica, extraviado, si se desinstala la app o si se borra la memoria caché antes de completar la sincronización.
+# **10. HERRAMIENTA DE “VENTAS FIADAS” — EXCLUSIÓN FINANCIERA**
+La funcionalidad de Ventas Fiadas constituye exclusivamente una herramienta técnica de registro contable y control numérico manual privada entre el Comercio y el Consumidor, incluyendo el registro de cargos, abonos parciales (incluso en Modo Offline con sincronización posterior) y envío de recordatorios. NED no realiza captación masiva y habitual de dinero, no es pasarela de pagos para este módulo, no actúa como entidad financiera ni responde por deudas insolutas o pérdidas económicas.
+# **11. DINÁMICAS COMERCIALES, SORTEOS, CONSUMIDORES PENDIENTES Y SIMULADOR**
+El Negocio asume de forma total, exclusiva y autónoma el riesgo comercial, operativo, legal y financiero de todas las dinámicas que active. NED actúa exclusivamente como intermediario tecnológico habilitador.
+## **11.1. Autonomía del Negocio sobre Recompensas**
+En todas las dinámicas que otorguen Recompensas (bonos, descuentos, promociones, puntos virtuales o puntos por efectivo), el Comercio se reserva el derecho autónomo de modificar, corregir, suspender, congelar o retirar la recompensa en cualquier momento, incluso después de haber sido entregada o acreditada al Consumidor, asumiendo exclusiva responsabilidad frente a este y manteniendo indemne a NED.
+## **11.2. Regla General de Desvinculación: Pérdida Irreversible al “Dejar de Seguir”**
 
-En Modo Offline, el Consumidor podrá consultar en su aplicación datos básicos almacenados en la memoria caché local de su dispositivo, limitados a: (i) saldo de puntos; (ii) premios o recompensas disponibles; y (iii) citas reservadas. El Consumidor reconoce y acepta que esta visualización es de carácter exclusivamente informativo y con corte a la última fecha y hora de sincronización efectiva. NED y el Comercio no garantizan que la información refleje transacciones encoladas o cancelaciones de citas efectuadas en el servidor mientras el dispositivo estuvo sin red.
-
-**5.3. Exoneración por Pérdida de Datos Locales:**
-
-NED queda plenamente eximida de responsabilidad por la pérdida de movimientos registrados en Modo Offline si el dispositivo del Comercio o del Consumidor es formateado, reiniciado a valores de fábrica, extraviado, si se desinstala la aplicación o si se borra la memoria caché del sistema antes de haber alcanzado una sincronización efectiva con los servidores de NED.
-
-**6. REGULACIÓN DETALLADA DE LAS DINÁMICAS COMERCIALES Y RECOMPENSAS**
-
-El Negocio asume de forma total, exclusiva y autónoma el riesgo comercial, operativo y financiero de las dinámicas comerciales que decida activar. NED actúa como intermediario tecnológico habilitador de la infraestructura digital.
-
-**6.1. Autonomía del Negocio sobre Recompensas:**
-
-En todas las dinámicas comerciales que otorguen Recompensas (bonos, descuentos, promociones, puntos virtuales o puntos por efectivo), el Negocio se reserva el derecho de modificar, corregir, actualizar el texto, suspender, congelar o retirar la recompensa en cualquier momento, incluso después de haber sido entregada o acreditada al Consumidor en su perfil. Este comportamiento es de entera responsabilidad del Negocio. NED actúa como intermediario tecnológico habilitador y queda liberada de cualquier reclamo por cambios o retiros de recompensas.
-
-**6.2. Regla General de Desvinculación: Pérdida Irreversible al 'Dejar de Seguir':**
-
-Cuando un Consumidor presiona 'Dejar de seguir' (Unfollow) a un negocio en la Plataforma, se producirán los siguientes efectos inmediatos e irreversibles:
-
-- **a) Nuevo Consumidor:** Pierde la recompensa de bienvenida. Si vuelve a seguir al negocio, NO volverá a recibir la recompensa de Nuevo Consumidor.
-- **b) Plan de Puntos:** PIERDE DE FORMA INMEDIATA E IRREVERSIBLE TODOS LOS PUNTOS ACUMULADOS. Al volver a seguir al negocio, NO se recuperan los puntos perdidos; su cuenta inicia en cero (0).
-- **c) Dinámica de Cumpleaños:** PIERDE EL BONO DE CUMPLEAÑOS. Si vuelve a seguir al negocio en el mismo año calendario, NO volverá a recibir el bono; el despacho se realiza mediante cron diario a las 07:30 AM en su fecha exacta de cumpleaños y cuenta con un candado/caché técnico anual.
-- **d) Dinámica de Referidos:** El referente que deje de seguir al negocio PIERDE DE FORMA INMEDIATA TODOS LOS DESCUENTOS Y PREMIOS ACUMULADOS PENDIENTES.
-- **e) Dinámica de Sorteos:** PIERDE AUTOMÁTICAMENTE TODAS SUS BOLETAS DE PARTICIPACIÓN en sorteos activos.
-
-**6.3. Condiciones Operativas por Dinámica:**
-
-- **Nuevo Consumidor:** Una sola activa. Saludo push a los ~2 minutos de seguir al negocio. Bono en plata opcional para primera compra registrada en la app. Modificable cuando el comercio guste.
-- **Sorteos:** Uno solo activo. Notificación a toda la comunidad de seguidores. Selección algorítmica al azar. Aviso por correo a ambas partes. Término de 30 días calendario para reclamar el premio. Si el Comercio elimina el sorteo, LAS BOLETAS YA ENTREGADAS SIGUEN VIGENTES y el sorteo se ejecutará en la fecha fijada, quedando el Comercio obligado a entregar el premio al ganador.
-- **Plan de Puntos / Puntos por Efectivo:** Uno solo activo. Catálogo propio o descuentos en plata directo en compra. Aviso inmediato. Cierre tranquilo: si el comercio apaga o vence el plan, los clientes tienen treinta (30) días calendario de gracia para redimir los puntos que alcanzaron a juntar.
-- **Referidos:** Una sola activa. Descuento para el cliente nuevo (sin compras previas en NED) y para el referente (activo únicamente al comprar el referido). Si vence, se elimina o dejan de seguir, los descuentos pendientes desaparecen.
-- **Cumpleaños:** Una sola activa. Bono alfanumérico con vigencia estricta de veinticuatro (24) horas. Si se cancela la dinámica en el día, los bonos entregados ese día se mantienen activos hasta el día siguiente (hasta cumplir sus 24 horas).
-- **Dos x Uno (2x1), Anuncios y Descuentos:** Sin límite de publicaciones. Alertas push masivas directas. Carácter meramente informativo, no atado a compras ni puntos dentro de la app; es comunicación comercial pura respaldada por el Comercio bajo el Estatuto del Consumidor.
-- **Alianzas Comerciales:** Beneficios cruzados entre dos (2) Comercios independientes suscritos en la Plataforma.
-
-**6.4. Simulador del Plan de Puntos y Deslinde Expreso de Asesoría Financiera y Contable:**
-
-NED pone a disposición de los Comercios y Usuarios en su entorno web oficial la herramienta interactiva denominada 'Simulador de Plan de Puntos' (accesible mediante el enlace: https://ned.mobi/pages/simulador-plan-puntos.html), la cual permite proyectar escenarios numéricos aproximados sobre la cantidad de compras requeridas, valor del punto, porcentaje de retorno y margen de descuento estimado para esquemas de fidelización.
-
-|**CARÁCTER MERAMENTE INFORMATIVO Y ORIENTATIVO:** El Simulador de Plan de Puntos constituye EXCLUSIVAMENTE una herramienta de ayuda pedagógica, estimación teórica y proyección referencial. Bajo ninguna circunstancia debe ser interpretado, considerado o utilizado como una guía definitiva, concluyente, auditoría económica o instrucción técnica final para la implementación del programa de fidelización del Comercio. Cada establecimiento de comercio cuenta con estructuras de costos, márgenes de ganancia, rotación de inventarios y obligaciones fiscales particulares e individuales.|
+|**EFECTOS INMEDIATOS AL DEJAR DE SEGUIR (UNFOLLOW):** Cuando un Consumidor presiona “Dejar de seguir” a un Comercio en la Plataforma, pierde de forma automática, inmediata e irreversible los beneficios acumulados con dicho negocio, sin posibilidad de recuperación si vuelve a seguirlo posteriormente.|
 | :- |
 
-RECOMENDACIÓN EXPRESA DE ASESORÍA PROFESIONAL INDEPENDIENTE: NED recomienda de forma enfática y formal a todos los Comercios y administradores que, previo a la configuración, publicación o ejecución definitiva de cualquier Plan de Puntos o sistema de recompensas en la Plataforma, contraten o consulten una asesoría contable, financiera y/o tributaria especializada e independiente. Dicha asesoría debe evaluar el impacto real del plan en el flujo de caja, la deducibilidad de gastos promocionales y la sostenibilidad fiscal del negocio.
+## **11.3. Resumen Operativo por Dinámica Comercial**
 
-EXONERACIÓN DE RESPONSABILIDAD FINANCIERA Y TRIBUTARIA: NED no asume responsabilidad alguna por desbalances de liquidez, pérdidas comerciales, reducción de márgenes de utilidad, cálculo deficiente de descuentos, contingencias tributarias o diferencias entre las proyecciones arrojadas por el simulador y los resultados económicos reales obtenidos por el Comercio tras la activación de su dinámica comercial.
+|**Dinámica**|**Reglas de Operación**|**Al “Dejar de Seguir”**|**Cancelación / Cierre**|
+| :- | :- | :- | :- |
+|**Nuevo Consumidor**|1 activa. Saludo push diferido (~2 min). Bono opcional en plata en primera compra.|Pierde el bono. Si vuelve a seguir, NO vuelve a recibirlo.|Modificable o eliminable por el Comercio en cualquier momento.|
+|**Sorteos**|1 activo. Notificación a seguidores. Selección aleatoria por algoritmo. Correo a partes. 30 días para reclamar.|Pierde automáticamente TODAS sus boletas de participación.|Si el Comercio elimina el sorteo, las boletas ya entregadas SIGUEN VIGENTES y debe entregar el premio.|
+|**Plan de Puntos / Efectivo**|1 activo. Catálogo propio o descuentos en plata directos en compra.|PIERDE TODOS LOS PUNTOS de inmediato. Si vuelve, inicia en 0.|Si se apaga o vence, el cliente tiene 30 días calendario de gracia para redimir.|
+|**Referidos**|1 activo. Valida cliente nuevo sin compras previas en NED. Referente activa al comprar el referido.|Si el Referente deja de seguir, pierde descuentos pendientes.|Si vence o se elimina, desaparecen los descuentos pendientes.|
+|**Cumpleaños**|1 activa. Despacho por cron diario 07:30 AM con candado anual. Vigencia estricta 24 horas.|Pierde el bono y NO vuelve a recibirlo ese año calendario.|Si se cancela ese día, los bonos ya entregados siguen vigentes hasta cumplir 24 horas.|
+|**2x1, Anuncios y Descuentos**|Sin límite. Alertas push directas. Carácter meramente informativo bajo Ley 1480 de 2011.|Deja de recibir alertas comerciales del Comercio.|Modificables o eliminables en cualquier momento por el Comercio.|
+|**Alianzas Comerciales**|Beneficios cruzados entre dos (2) Comercios independientes suscritos.|Sujeto a vinculación activa con los comercios aliados.|Regido por vigencia acordada entre los comercios participantes.|
 
-**7. FUNCIONALIDAD DE RESERVA DE CITAS Y AGENDAMIENTO**
+## **11.4. Dinámica de Sorteos: Intermediación Tecnológica y Permisos de Ley**
+Respecto de la dinámica comercial de Sorteos, las partes reconocen y aceptan expresamente que:
 
-La Plataforma pone a disposición del Usuario el módulo tecnológico de Reserva de Citas, el cual permite a los Consumidores solicitar, programar o reservar turnos o atenciones para los servicios que el Negocio promocione.
+- **NED como Mero Intermediario Tecnológico:** NED provee exclusivamente la herramienta informática para la emisión de boletas digitales y la selección aleatoria de ganadores mediante su algoritmo interno. NED NO organiza, patrocina, promueve, avala, audita ni responde por la legalidad de los sorteos o rifas implementados por los Negocios.
+- **Responsabilidad Exclusiva del Negocio sobre Permisos de Ley:** Es obligación exclusiva, previa e indelegable del Comercio verificar, tramitar y obtener todos los permisos, autorizaciones administrativas, pólizas de garantía y pagos de derechos de explotación exigidos por la legislación colombiana vigente antes de activar cualquier sorteo en la Plataforma. Esto incluye, según corresponda a la naturaleza, mecánica y alcance territorial del sorteo, las autorizaciones ante Coljuegos, las entidades territoriales o sociedades de capital público departamental (Loterías) conforme a la Ley 643 de 2001 y el Decreto 1068 de 2015, así como el cumplimiento de las normas sobre promociones y ofertas del Estatuto del Consumidor (Ley 1480 de 2011) y las retenciones o impuestos aplicables a los premios.
+- **Declaración de Cumplimiento, Indemnidad y Suspensión:** Al configurar y activar un Sorteo, el Negocio declara bajo su exclusiva responsabilidad contar con todas las autorizaciones legales exigibles (o encontrarse legalmente exento) y se obliga a mantener indemne a NED SYSTEM S.A.S. frente a cualquier multa, investigación, sanción administrativa, reclamación de consumidores o proceso penal (incluido el artículo 312 del Código Penal) derivado de la falta de permisos. NED podrá suspender preventivamente cualquier sorteo si recibe requerimiento de autoridad competente o detecta indicios de incumplimiento legal, sin lugar a indemnización.
+## **11.5. Consumidores Pendientes, Seguimiento Silencioso y Disputas de Identidad**
+Los Comercios pueden asignar puntos o boletas a clientes sin cuenta mediante su número de documento, disponiendo de una ventana de setenta y dos (72) horas para corregir errores de digitación o anular el movimiento pendiente. Al registrarse posteriormente, el sistema valida el correo con un código de 6 dígitos (omitido en Google/Apple) y transfiere atómicamente los movimientos. Cuando un usuario ya registrado en NED realiza una compra en una tienda o sucursal nueva (manual, fiado o POS), el sistema genera un seguimiento automático silencioso hacia dicha sede para acumular Puntos y Sorteos, sin activar la recompensa de Nuevo Consumidor. Ante un reporte de disputa de identidad por presunto uso indebido de documento, NED podrá congelar preventivamente las redenciones hasta su resolución administrativa; el Comercio deberá exigir la presentación del documento físico cuando el sistema muestre alerta preventiva.
+## **11.6. Simulador de Plan de Puntos y Deslinde de Asesoría Financiera**
+La herramienta web alojada en https://ned.mobi/pages/simulador-plan-puntos.html constituye exclusivamente una calculadora orientativa, pedagógica y referencial. Bajo ninguna circunstancia debe ser considerada como guía definitiva o asesoría económica o tributaria. NED recomienda expresamente consultar una asesoría contable, financiera o tributaria independiente antes de implementar cualquier Plan de Puntos, y se exonera de responsabilidad por pérdidas comerciales, desbalances de liquidez o contingencias fiscales.
+# **12. RESERVA DE CITAS, ENCUESTAS NPS Y GESTIÓN MULTISUCURSAL**
+- **Reserva de Citas:** NED actúa exclusivamente como herramienta tecnológica facilitadora de agenda. NED no responde por inasistencia (no-show), impuntualidad, cancelaciones tardías, cobros no autorizados o fallas en la prestación del servicio. Cualquier reclamo se gestiona directamente entre Consumidor y Comercio.
+- **Encuestas Transaccionales de Lealtad (NPS):** La Plataforma envía encuestas NPS post-compra bajo reglas automáticas de enfriamiento temporal (cooldowns de 60 y 14 días) y permite al Comercio visualizar comentarios y realizar cierre de ciclo desde el chat o la ficha del seguidor. Las calificaciones y opiniones son responsabilidad exclusiva de quien las emite; NED no responde por la gestión de atención al cliente que realice el Comercio tras recibir una evaluación.
+- **Administración Multisucursal Centralizada (Plan Enterprise):** Los Comercios con suscripción en Plan Enterprise pueden administrar múltiples sucursales y segmentar campañas, catálogos o dinámicas. La selección de las sucursales de destino es responsabilidad exclusiva del Comercio, quedando NED eximida de responsabilidad por errores de parametrización.
+# **13. INTEGRACIONES POS, AUDITORÍA Y SERVICIOS CONECTADOS**
+Las integraciones POS vinculan las ventas del establecimiento con la Plataforma bajo las siguientes reglas:
 
-NED actúa exclusivamente como una herramienta tecnológica facilitadora de la gestión de agenda. Por lo tanto, NED no se hace responsable bajo ningún concepto por el incumplimiento, inasistencia (no-show), falta de puntualidad, cancelación tardía, cobros no autorizados, rechazo de atenciones o fallas en la calidad de la prestación del servicio que puedan ser cometidos tanto por el Negocio como por el Consumidor.
+|**Modalidad POS**|**Planes Habilitados**|**Condiciones y Responsabilidad**|
+| :- | :- | :- |
+|**Factura Manual**|Todos los planes|El cajero registra identificación, número de factura y monto bajo responsabilidad exclusiva del Comercio. Ventana de 72 horas para corregir o anular pendientes.|
+|**Escanear Tirilla**|Desde Plan Start|Lectura de QR o código de barras en tirilla física mediante la app. Control antifraude de idempotencia de 72 horas contra re-escaneo.|
+|**API Directa (M2M)**|Plan Pro y Enterprise|Integración HTTP POST con SLA de respuesta < 20 ms en infraestructura de NED. El Comercio es único responsable de custodiar su X-Ned-Api-Key y credenciales.|
 
-Cualquier diferencia, reclamo, reprogramación, solicitud de devolución de dinero o cobro de sanciones por inasistencia derivado de una cita agendada deberá ser gestionado de manera directa y exclusiva entre el Consumidor y el Comercio.
+La configuración de reglas Regex de factura es responsabilidad del Comercio. El módulo de Auditoría y Conciliación POS (disponible para Plan Pro y Plan Enterprise, con exportación XLSX y CSV) es meramente informativo y operativo: NED no es proveedor de facturación electrónica ni sustituye obligaciones contables o tributarias ante la DIAN, ni garantiza el funcionamiento de software POS/ERP o redes de terceros (Siigo, Alegra, Vendty, Helisa, ICG, Micros, entre otros).
+# **14. PRIVACIDAD Y PROTECCIÓN DE DATOS PERSONALES (HABEAS DATA)**
+NED rige el tratamiento de datos personales conforme a la Ley 1581 de 2012, el Decreto 1074 de 2015 y su Política de Tratamiento de Datos Personales. Bajo el principio de circulación restringida, los Comercios solo pueden visualizar el Nombre y el ID único de sus seguidores (salvo los datos de contacto o dirección que el Consumidor suministre libremente en el Chat para coordinar la entrega de un pedido a domicilio). Los derechos ARCO (consultas en 10 días hábiles; reclamos en 15 días hábiles) se atienden en info@ned.mobi y mediante las herramientas in-app de privacidad.
+# **15. RESTRICCIONES DE USO, DISPONIBILIDAD Y DISPOSICIONES GENERALES**
+- **Restricciones de Uso y Causales de Bloqueo o Expulsión:** Se prohíbe el registro de menores de 18 años, fines ilícitos, suplantación de identidad, carga de contenido ilegal o pornográfico, abuso, drogas, delitos o phishing en Chat, ingeniería inversa, scraping, y el incumplimiento reiterado en pedidos del carrito o entregas. NED podrá suspender o cancelar cuentas infractoras de forma definitiva sin lugar a indemnización y ejercer las acciones legales pertinentes.
+- **Disponibilidad Tecnológica:** NED no garantiza disponibilidad ininterrumpida al 100% por dependencia de redes, servidores en la nube y proveedores externos. Ante fallas masivas durante dinámicas activas, se extenderán o reprogramarán las vigencias afectadas al restablecerse el servicio.
+- **Enlaces y Anuncios de Terceros:** NED no controla ni responde por sitios web de terceros enlazados ni por la veracidad de anuncios de anunciantes externos.
+- **Independencia y Separabilidad:** Estos Términos no crean relación laboral, sociedad, agencia ni franquicia entre NED y los Usuarios. Si alguna cláusula resulta inválida o ineficaz, las restantes conservarán plena vigencia.
+- **Ley Aplicable y Jurisdicción:** Estos Términos y Condiciones se rigen por las leyes de la República de Colombia y cualquier controversia no resuelta de forma amistosa se someterá a los jueces ordinarios competentes de Colombia.
+# **16. IDENTIFICACIÓN DEL OPERADOR Y CANALES DE ATENCIÓN**
 
-**8. EXHIBICIÓN DE PORTAFOLIOS, CATÁLOGOS DE PRODUCTOS Y SERVICIOS**
+|**Concepto**|**Detalle Oficial**|
+| :- | :- |
+|**Razón Social / NIT**|NED SYSTEM S.A.S.  —  NIT: 901.404.605 – 9|
+|**Dirección de Notificaciones**|Carrera 44 No. 62 Sur - 33, Sabaneta, Antioquia - Colombia|
+|**Correo Electrónico Oficial (PQR y Habeas Data)**|info@ned.mobi|
+|**Portal Web y Simulador**|https://ned.mobi  |  https://ned.mobi/pages/simulador-plan-puntos.html|
+|**Versión y Fecha de Vigencia**|Versión Oficial 11.0  —  Diciembre de 2026|
 
-Los portafolios y catálogos de productos y servicios (indicando precios y el estado del bien como 'Nuevo' o 'Usado') operan como vitrina comercial y no están conectados en tiempo real a inventarios sistematizados ni stock de almacén.
-
-Precios y disponibilidad están sujetos a cambios sin previo aviso por parte del Comercio. La clasificación del estado del bien (nuevo/usado), idoneidad y garantías legales corresponden exclusivamente al Comercio. NED no es vendedor ni custodio de los bienes.
-
-**9. ADMINISTRACIÓN MULTISUCURSAL CENTRALIZADA (PLAN PREMIUM)**
-
-Los suscriptores de Plan PREMIUM pueden administrar múltiples sucursales y emitir campañas segmentadas desde un panel unificado. El Comercio es el único responsable de seleccionar correctamente la sucursal de destino. NED queda liberada de responsabilidad si el Comercio induce a error al consumidor despachando una dinámica a una sede equivocada.
-
-**10. INTEGRACIONES POS Y SERVICIOS CONECTADOS**
-
-Servicio reservado para Plan PRO y PREMIUM. Comprende tres modalidades: Factura Manual (cajero digita datos bajo su exclusiva responsabilidad), Escaneo de Tirilla (lectura QR/barras con protección antifraude de 72 horas) y API Directa (SLA de respuesta < 20 ms en servidores de NED). El Comercio es responsable único de custodiar su API\_KEY y API\_SECRET. Los reportes del módulo Auditoría POS son de carácter informativo y promocional; NED no es software de facturación electrónica ni sustituye obligaciones tributarias ante la DIAN.
-
-**11. PRIVACIDAD Y PROTECCIÓN DE DATOS PERSONALES**
-
-NED rige el tratamiento de datos personales bajo la Ley 1581 de 2012 y su Política de Privacidad.
-
-Minimización y Circulación Restringida: Los Negocios solo podrán visualizar el Nombre y el ID único de los Consumidores que decidan seguirlos. NED bajo ninguna circunstancia compartirá teléfonos, correos electrónicos ni direcciones de residencia de los Consumidores con los Comercios.
-
-Canales de Atención y Ejercicio de Derechos (Habeas Data): Para peticiones, quejas, reclamos o ejercicio de derechos ARCO (Acceso, Rectificación, Cancelación y Oposición), los Usuarios disponen del correo oficial: info@ned.mobi y de las herramientas in-app de gestión de privacidad, con tiempos de respuesta tipificados por ley (10 días hábiles para consultas, 15 días hábiles para reclamos).
-
-**12. PROPIEDAD INTELECTUAL, DISPONIBILIDAD Y LEY APLICABLE**
-
-Propiedad Intelectual: El Comercio garantiza la titularidad de los contenidos y fotos que publique, manteniendo indemne a NED por reclamaciones de derechos de autor o marcas.
-
-Disponibilidad: NED no garantiza un funcionamiento ininterrumpido al 100%. Ante fallas técnicas masivas durante dinámicas activas, se reprogramarán las vigencias una vez normalizada la operación.
-
-Ley y Jurisdicción: Los presentes Términos se rigen por las leyes de la República de Colombia y se someten a los jueces ordinarios competentes.
-
-**13. CANALES DE ATENCIÓN Y NOTIFICACIONES**
-
-- **Razón Social:** NED SYSTEM S.A.S.
-- **NIT:** 901.404.605 – 9
-- **Dirección Física:** Sabaneta, Antioquia - Colombia.
-- **Correo Electrónico Oficial:** info@ned.mobi
-- **Portal Web Oficial:** <https://ned.mobi>
-- **FECHA DE CORTE:** Última Actualización y Versión Oficial: Octubre de 2026 (Versión 8.0).
-Página 1
+NIT 901.404.605 – 9  |  Sabaneta, Antioquia  |  Página 1 de 2
