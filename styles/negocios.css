@@ -1386,6 +1386,326 @@ main {
     max-inline-size: 760px;
 }
 
+/* =========================================
+   Sección Clientes VIP
+   ========================================= */
+.vip-section {
+    inline-size: 100%;
+    margin-block: 4.5rem 0;
+    padding-block: 4.5rem;
+    padding-inline: 1.5rem;
+    background: linear-gradient(180deg, #fffdf2 0%, #ffffff 100%);
+    border-top: 3.5px solid var(--text-negro);
+}
+
+.vip-container {
+    max-inline-size: 1200px;
+    margin-inline: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2.75rem;
+}
+
+.vip-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-inline-size: 820px;
+    margin-inline: auto;
+}
+
+.vip-badge {
+    margin-bottom: 1rem;
+    background-color: var(--amarillo);
+    color: var(--text-negro);
+}
+
+.vip-title {
+    font-family: "Outfit", sans-serif;
+    font-weight: 900;
+    font-size: clamp(1.9rem, 1.2rem + 2.5vw, 3rem);
+    line-height: 1.12;
+    color: var(--text-negro);
+    text-transform: uppercase;
+    letter-spacing: -0.5px;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.vip-title .highlight {
+    color: var(--magenta);
+}
+
+.vip-subtitle {
+    font-family: "Nunito", sans-serif;
+    font-size: clamp(1.05rem, 0.9rem + 0.5vw, 1.25rem);
+    font-weight: 600;
+    color: #4b5563;
+    line-height: 1.55;
+    text-align: center;
+}
+
+.vip-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    grid-template-rows: auto auto 1fr;
+    gap: 1.75rem;
+}
+
+.vip-card {
+    grid-row: span 3;
+    display: grid;
+    /* Fallback explicit tracks followed by subgrid for baseline sibling alignment */
+    grid-template-rows: auto auto 1fr;
+    grid-template-rows: subgrid;
+    gap: 1rem;
+    background-color: #ffffff;
+    border: 3px solid var(--text-negro);
+    border-radius: 20px;
+    box-shadow: 7px 7px 0px var(--text-negro);
+    padding: 1.8rem;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.2s;
+}
+
+.vip-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 10px 10px 0px var(--magenta);
+}
+
+.vip-icon {
+    inline-size: 56px;
+    block-size: 56px;
+    border-radius: 15px;
+    border: 2.5px solid var(--text-negro);
+    box-shadow: 3px 3px 0px var(--text-negro);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.vip-icon svg {
+    display: block;
+}
+
+.vip-icon--meta {
+    background-color: var(--amarillo);
+    color: var(--text-negro);
+}
+
+.vip-icon--ciclo {
+    background-color: var(--magenta);
+    color: #ffffff;
+}
+
+.vip-icon--exclusivo {
+    background-color: var(--text-negro);
+    color: var(--amarillo);
+}
+
+.vip-card header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.vip-tag {
+    display: inline-block;
+    font-family: "Outfit", sans-serif;
+    font-weight: 800;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding: 0.22rem 0.75rem;
+    border-radius: 999px;
+    border: 2px solid var(--text-negro);
+    background-color: #f3f4f6;
+    color: var(--text-negro);
+}
+
+.vip-card h3 {
+    font-family: "Outfit", sans-serif;
+    font-weight: 900;
+    font-size: clamp(1.3rem, 1.05rem + 0.7vw, 1.65rem);
+    color: var(--text-negro);
+    text-transform: uppercase;
+    line-height: 1.18;
+    text-align: left;
+}
+
+.vip-card p {
+    font-family: "Nunito", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #4b5563;
+    line-height: 1.55;
+    text-align: left;
+}
+
+.vip-flow-panel {
+    background-color: var(--text-negro);
+    color: #ffffff;
+    border: 3px solid var(--text-negro);
+    border-radius: 22px;
+    box-shadow: 8px 8px 0px var(--magenta);
+    padding: 2.25rem 1.8rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.vip-flow-title {
+    font-family: "Outfit", sans-serif;
+    font-weight: 900;
+    font-size: clamp(1.35rem, 1rem + 1.2vw, 1.9rem);
+    color: #ffffff;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.vip-steps-grid {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+    gap: 1.25rem;
+}
+
+.vip-step-card {
+    background-color: #ffffff;
+    color: var(--text-negro);
+    border: 2.5px solid #ffffff;
+    border-radius: 16px;
+    box-shadow: 4px 4px 0px var(--amarillo);
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.2s;
+}
+
+.vip-step-card:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px var(--amarillo);
+}
+
+.vip-step-num {
+    inline-size: 34px;
+    block-size: 34px;
+    border-radius: 50%;
+    background-color: var(--magenta);
+    color: #ffffff;
+    font-family: "Outfit", sans-serif;
+    font-weight: 900;
+    font-size: 1.05rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid var(--text-negro);
+}
+
+.vip-step-card h4 {
+    font-family: "Outfit", sans-serif;
+    font-weight: 800;
+    font-size: 1.12rem;
+    color: var(--text-negro);
+    line-height: 1.25;
+}
+
+.vip-step-card p {
+    font-family: "Nunito", sans-serif;
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: #4b5563;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.vip-tip {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    background-color: var(--amarillo);
+    border: 3px solid var(--text-negro);
+    border-radius: 18px;
+    box-shadow: 6px 6px 0px var(--text-negro);
+    padding: 1.5rem 1.75rem;
+}
+
+.vip-tip-icon {
+    flex-shrink: 0;
+    inline-size: 52px;
+    block-size: 52px;
+    border-radius: 14px;
+    background-color: var(--magenta);
+    color: #ffffff;
+    border: 2.5px solid var(--text-negro);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.vip-tip-icon svg {
+    display: block;
+}
+
+.vip-tip-content {
+    flex: 1 1 280px;
+    min-inline-size: 0;
+}
+
+.vip-tip-content h4 {
+    font-family: "Outfit", sans-serif;
+    font-weight: 900;
+    font-size: 1.22rem;
+    color: var(--text-negro);
+    text-transform: uppercase;
+    margin-bottom: 0.25rem;
+}
+
+.vip-tip-content p {
+    font-family: "Nunito", sans-serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text-negro);
+    line-height: 1.45;
+    text-align: left;
+}
+
+.vip-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-block-size: 44px;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--magenta);
+    color: #ffffff;
+    font-family: "Outfit", sans-serif;
+    font-weight: 800;
+    font-size: 1.02rem;
+    border: 2.5px solid var(--text-negro);
+    border-radius: 12px;
+    box-shadow: 4px 4px 0px var(--text-negro);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.vip-cta-btn:hover {
+    background-color: #ffffff;
+    color: var(--text-negro);
+    transform: translate(-2px, -2px);
+    box-shadow: 6px 6px 0px var(--text-negro);
+}
+
+.vip-cta-btn:focus-visible {
+    outline: 3px solid var(--text-negro);
+    outline-offset: 3px;
+}
+
 /* Estilos para la sección mensaje_final_pag */
 .mensaje_final_pag {
     width: 100%;
@@ -1890,14 +2210,45 @@ main {
     .marketplace-dynamics-strip {
         padding: 1.5rem 1.1rem;
     }
+
+    /* Responsive para Clientes VIP */
+    .vip-section {
+        margin-block: 3rem 0;
+        padding-block: 3rem;
+        padding-inline: 1rem;
+    }
+
+    .vip-card {
+        padding: 1.4rem;
+    }
+
+    .vip-flow-panel {
+        padding: 1.5rem 1rem;
+    }
+
+    .vip-tip {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1.25rem;
+    }
+
+    .vip-cta-btn {
+        inline-size: 100%;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .marketplace-card {
+    .marketplace-card,
+    .vip-card,
+    .vip-step-card,
+    .vip-cta-btn {
         transition: none;
     }
 
-    .marketplace-card:hover {
+    .marketplace-card:hover,
+    .vip-card:hover,
+    .vip-step-card:hover,
+    .vip-cta-btn:hover {
         transform: none;
     }
 }
