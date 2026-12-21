@@ -58,6 +58,7 @@
     "click_contact_cta",
     "click_planes_cta",
     "click_newsletter",
+    "open_brevo_chat",
     "generate_lead",
   ]);
 

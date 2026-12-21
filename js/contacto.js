@@ -38,6 +38,9 @@ document.addEventListener("DOMContentLoaded", () => {
   if (openChatBtn) {
     openChatBtn.addEventListener("click", () => {
       if (window.BrevoConversations && typeof window.BrevoConversations === "function") {
+        if (typeof window.nedTrack === "function") {
+          window.nedTrack("open_brevo_chat", { source: "contacto_btn" });
+        }
         window.BrevoConversations("openChat", true);
       } else {
         showAlert("El widget de chat se está iniciando, o puedes escribirnos directamente a info@ned.mobi.", "info");

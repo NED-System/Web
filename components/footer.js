@@ -86,16 +86,24 @@ function injectAnalyticsAssets() {
         const link = document.createElement('link');
         link.id = 'ned-cookies-css';
         link.rel = 'stylesheet';
-        link.href = `${basePath}styles/cookies.css?v=8.5`;
+        link.href = `${basePath}styles/cookies.css?v=8.6`;
         document.head.appendChild(link);
     }
 
     if (!document.getElementById('ned-analytics-js')) {
         const script = document.createElement('script');
         script.id = 'ned-analytics-js';
-        script.src = `${basePath}js/analytics.js?v=8.5`;
+        script.src = `${basePath}js/analytics.js?v=8.6`;
         script.defer = true;
         document.head.appendChild(script);
+    }
+
+    if (!document.getElementById('ned-personalization-js')) {
+        const pScript = document.createElement('script');
+        pScript.id = 'ned-personalization-js';
+        pScript.src = `${basePath}js/personalization.js?v=8.6`;
+        pScript.defer = true;
+        document.head.appendChild(pScript);
     }
 }
 
