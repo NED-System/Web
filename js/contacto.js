@@ -83,6 +83,10 @@ document.addEventListener("DOMContentLoaded", () => {
         motivo: form.querySelector("#motivo").value,
         mensaje: form.querySelector("#mensaje").value.trim(),
         website_hp: honeypot ? honeypot.value : "",
+        context:
+          typeof window.getNedLeadContext === "function"
+            ? window.getNedLeadContext()
+            : null,
       };
 
       // Estado de carga en la UI

@@ -22,6 +22,8 @@
     metaPixelId: "1175119764946971",       // Meta Pixel (Instagram/Facebook Ads)
     clarityProjectId: "zkaimy66uj",        // Microsoft Clarity (mapas de calor)
     tiktokPixelId: "",                     // Opcional para futuro (ej. "CXXXXXXXXXXXX")
+    firstPartyEndpoint: "https://nedback.ned.mobi/api/public/web-analytics/event",
+    enableFirstParty: true,
     debug: false,                          // O usa ?ned_debug=1 en la URL
   };
 
@@ -35,7 +37,42 @@
 
   const STORAGE_KEY = "ned_cookie_consent_v1";
   const UTM_STORAGE_KEY = "ned_utm_attribution";
+  const VISITOR_ID_KEY = "ned_visitor_id_v1";
+  const SESSION_ID_KEY = "ned_session_id_v1";
+  const JOURNEY_STORAGE_KEY = "ned_visitor_journey_v1";
   const CONSENT_VERSION = 1;
+  const MAX_PENDING_EVENTS = 20;
+  const MAX_PAGES_VISITED = 15;
+
+  const FIRST_PARTY_EVENTS = new Set([
+    "view_segment_negocios",
+    "view_segment_consumidores",
+    "view_planes",
+    "view_integracion_pos",
+    "view_simulador_puntos",
+    "view_crear_flyer",
+    "use_simulador_puntos",
+    "download_flyer",
+    "click_download_app",
+    "click_webapp_login",
+    "click_contact_cta",
+    "click_planes_cta",
+    "click_newsletter",
+    "generate_lead",
+  ]);
+
+  const JOURNEY_MILESTONES = new Set([
+    "view_segment_negocios",
+    "view_planes",
+    "view_integracion_pos",
+    "view_simulador_puntos",
+    "use_simulador_puntos",
+    "download_flyer",
+    "click_download_app",
+    "generate_lead",
+  ]);
+
+  const pendingEvents = [];
 
   const isDebug =
     NED_ANALYTICS_CONFIG.debug ||
@@ -179,6 +216,261 @@
   const utmAttribution = captureUtmAttribution();
 
   // ===========================================================================
+  // 3B. IDENTIFICADORES, DISPOSITIVO, RECORRIDO Y FIRST-PARTY (Con Consentimiento)
+  // ===========================================================================
+  function detectDeviceType() {
+    const ua = (navigator.userAgent || "").toLowerCase();
+    if (/ipad|tablet|(android(?!.*mobile))/.test(ua)) return "tablet";
+    if (/mobi|iphone|ipod|android|blackberry|iemobile|opera mini/.test(ua)) {
+      return "mobile";
+    }
+    return "desktop";
+  }
+
+  function getCookieValue(name) {
+    try {
+      const prefix = `${encodeURIComponent(name)}=`;
+      const parts = (document.cookie || "").split(";");
+      for (let i = 0; i < parts.length; i++) {
+        const part = parts[i].trim();
+        if (part.startsWith(prefix)) {
+          return decodeURIComponent(part.slice(prefix.length));
+        }
+      }
+      return "";
+    } catch (_) {
+      return "";
+    }
+  }
+
+  function getClaritySessionId() {
+    if (!currentConsent || !currentConsent.analytics) return null;
+    const raw = getCookieValue("_clsk");
+    if (!raw) return null;
+    const firstPart = raw.split("|")[0].trim();
+    return firstPart ? firstPart.slice(0, 100) : null;
+  }
+
+  function generateId(prefix) {
+    try {
+      if (typeof crypto !== "undefined" && typeof crypto.randomUUID === "function") {
+        return crypto.randomUUID();
+      }
+    } catch (_) {
+      // Fallback abajo
+    }
+    return `${prefix}_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`;
+  }
+
+  function getOrCreateVisitorId() {
+    if (!currentConsent || !currentConsent.analytics) return null;
+    let id = safeLocalGet(VISITOR_ID_KEY);
+    if (!id) {
+      id = generateId("vis");
+      safeLocalSet(VISITOR_ID_KEY, id);
+    }
+    return id;
+  }
+
+  function getOrCreateSessionId() {
+    if (!currentConsent || !currentConsent.analytics) return null;
+    let id = safeSessionGet(SESSION_ID_KEY);
+    if (!id) {
+      id = generateId("ses");
+      safeSessionSet(SESSION_ID_KEY, id);
+    }
+    return id;
+  }
+
+  function readJourney() {
+    if (!currentConsent || !currentConsent.analytics) {
+      return {
+        landing_page: null,
+        pages_visited: [],
+        milestones: [],
+        simulator_summary: null,
+      };
+    }
+    try {
+      const raw = safeLocalGet(JOURNEY_STORAGE_KEY);
+      const parsed = raw ? JSON.parse(raw) : null;
+      if (parsed && typeof parsed === "object") {
+        return {
+          landing_page: typeof parsed.landing_page === "string" ? parsed.landing_page : null,
+          pages_visited: Array.isArray(parsed.pages_visited) ? parsed.pages_visited.slice(0, MAX_PAGES_VISITED) : [],
+          milestones: Array.isArray(parsed.milestones) ? parsed.milestones.slice(0, 20) : [],
+          simulator_summary: parsed.simulator_summary && typeof parsed.simulator_summary === "object" ? parsed.simulator_summary : null,
+        };
+      }
+    } catch (_) {
+      // Ignorar JSON corrupto
+    }
+    return {
+      landing_page: null,
+      pages_visited: [],
+      milestones: [],
+      simulator_summary: null,
+    };
+  }
+
+  function writeJourney(journey) {
+    if (!currentConsent || !currentConsent.analytics) return;
+    safeLocalSet(JOURNEY_STORAGE_KEY, JSON.stringify(journey));
+  }
+
+  function recordJourneyPageView() {
+    if (!currentConsent || !currentConsent.analytics) return;
+    const path = (window.location.pathname || "/").slice(0, 255);
+    const journey = readJourney();
+    if (!journey.landing_page) {
+      journey.landing_page = path;
+    }
+    if (!journey.pages_visited.includes(path)) {
+      journey.pages_visited.push(path);
+      if (journey.pages_visited.length > MAX_PAGES_VISITED) {
+        journey.pages_visited = journey.pages_visited.slice(-MAX_PAGES_VISITED);
+      }
+    }
+    writeJourney(journey);
+  }
+
+  function recordJourneyMilestone(eventName, params) {
+    if (!currentConsent || !currentConsent.analytics) return;
+    const journey = readJourney();
+    let changed = false;
+
+    if (JOURNEY_MILESTONES.has(eventName) && !journey.milestones.includes(eventName)) {
+      journey.milestones.push(eventName);
+      changed = true;
+    }
+
+    if (eventName === "use_simulador_puntos" && params && typeof params === "object") {
+      journey.simulator_summary = {
+        method: typeof params.method === "string" ? params.method.slice(0, 40) : "servilleta",
+        business_type: typeof params.business_type === "string" ? params.business_type.slice(0, 60) : null,
+        is_viable: Boolean(params.is_viable),
+      };
+      changed = true;
+    }
+
+    if (changed) {
+      writeJourney(journey);
+    }
+  }
+
+  function sendFirstPartyPayload(payload) {
+    if (!NED_ANALYTICS_CONFIG.enableFirstParty) return;
+    const endpoint = NED_ANALYTICS_CONFIG.firstPartyEndpoint;
+    if (!isConfigured(endpoint)) return;
+
+    const body = JSON.stringify(payload);
+    try {
+      if (typeof fetch === "function") {
+        fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body,
+          keepalive: true,
+          mode: "cors",
+        }).catch(() => {
+          // Silencioso: no afectar UX
+        });
+        return;
+      }
+      if (typeof navigator !== "undefined" && typeof navigator.sendBeacon === "function") {
+        const blob = new Blob([body], { type: "application/json" });
+        navigator.sendBeacon(endpoint, blob);
+      }
+    } catch (_) {
+      // Silencioso
+    }
+  }
+
+  function sendFirstPartyEvent(eventName, params, occurredAt) {
+    if (!currentConsent || !currentConsent.analytics) return;
+    if (!FIRST_PARTY_EVENTS.has(eventName)) return;
+
+    sendFirstPartyPayload({
+      event_name: eventName,
+      visitor_id: getOrCreateVisitorId(),
+      session_id: getOrCreateSessionId(),
+      segment: params && typeof params.segment === "string" ? params.segment : null,
+      page_path: (window.location.pathname || "/").slice(0, 255),
+      device_type: detectDeviceType(),
+      utm_source: utmAttribution.utm_source || null,
+      utm_medium: utmAttribution.utm_medium || null,
+      utm_campaign: utmAttribution.utm_campaign || null,
+      utm_term: utmAttribution.utm_term || null,
+      utm_content: utmAttribution.utm_content || null,
+      initial_referrer: utmAttribution.initial_referrer || null,
+      consent_analytics: true,
+      consent_marketing: Boolean(currentConsent.marketing),
+      metadata: params || {},
+      occurred_at: occurredAt || new Date().toISOString(),
+    });
+  }
+
+  function sendCookieConsentChoice(choice, consent) {
+    sendFirstPartyPayload({
+      event_name: "cookie_consent_choice",
+      visitor_id: null,
+      session_id: null,
+      page_path: (window.location.pathname || "/").slice(0, 255),
+      device_type: detectDeviceType(),
+      consent_analytics: Boolean(consent && consent.analytics),
+      consent_marketing: Boolean(consent && consent.marketing),
+      metadata: { choice: choice || "custom" },
+      occurred_at: new Date().toISOString(),
+    });
+  }
+
+  window.getNedLeadContext = function () {
+    const analyticsAllowed = Boolean(currentConsent && currentConsent.analytics);
+    const marketingAllowed = Boolean(currentConsent && currentConsent.marketing);
+
+    const attribution = {
+      utm_source: utmAttribution.utm_source || null,
+      utm_medium: utmAttribution.utm_medium || null,
+      utm_campaign: utmAttribution.utm_campaign || null,
+      utm_term: utmAttribution.utm_term || null,
+      utm_content: utmAttribution.utm_content || null,
+      initial_referrer: utmAttribution.initial_referrer || null,
+    };
+
+    if (marketingAllowed) {
+      attribution.gclid = utmAttribution.gclid || null;
+      attribution.fbclid = utmAttribution.fbclid || null;
+      attribution.fbp = getCookieValue("_fbp") || null;
+      attribution.fbc = getCookieValue("_fbc") || null;
+    }
+
+    const journey = {
+      device_type: detectDeviceType(),
+      page_path: (window.location.pathname || "/").slice(0, 255),
+    };
+
+    if (analyticsAllowed) {
+      const stored = readJourney();
+      journey.visitor_id = getOrCreateVisitorId();
+      journey.session_id = getOrCreateSessionId();
+      journey.clarity_session_id = getClaritySessionId();
+      journey.landing_page = stored.landing_page || journey.page_path;
+      journey.pages_visited = stored.pages_visited;
+      journey.milestones = stored.milestones;
+      journey.simulator_summary = stored.simulator_summary;
+    }
+
+    return {
+      consent: {
+        analytics: analyticsAllowed,
+        marketing: marketingAllowed,
+      },
+      attribution,
+      journey,
+    };
+  };
+
+  // ===========================================================================
   // 4. PERSISTENCIA Y APLICACIÓN DE CONSENTIMIENTO
   // ===========================================================================
   function readSavedConsent() {
@@ -199,7 +491,7 @@
     }
   }
 
-  function saveConsent(preferences) {
+  function saveConsent(preferences, choice) {
     const payload = {
       version: CONSENT_VERSION,
       updatedAt: new Date().toISOString(),
@@ -208,11 +500,33 @@
       marketing: Boolean(preferences.marketing),
     };
 
+    const resolvedChoice =
+      choice ||
+      (payload.analytics && payload.marketing
+        ? "all"
+        : !payload.analytics && !payload.marketing
+        ? "essential_only"
+        : "custom");
+
     safeLocalSet(STORAGE_KEY, JSON.stringify(payload));
     document.cookie = `ned_consent=1; max-age=15552000; path=/; SameSite=Lax`;
     currentConsent = payload;
     applyConsent(payload);
+    sendCookieConsentChoice(resolvedChoice, payload);
     return payload;
+  }
+
+  function flushPendingEvents(consent) {
+    const queued = pendingEvents.splice(0, pendingEvents.length);
+    if (!queued.length) return;
+    if (!consent.analytics && !consent.marketing) {
+      logDebug("Cola pre-consentimiento descartada:", queued.length);
+      return;
+    }
+    logDebug("Enviando eventos encolados pre-consentimiento:", queued.length);
+    queued.forEach((item) => {
+      dispatchEvent(item.eventName, item.params, item.occurredAt);
+    });
   }
 
   function applyConsent(consent) {
@@ -229,11 +543,14 @@
 
     if (consent.analytics) {
       loadAnalyticsProviders();
+      recordJourneyPageView();
     }
 
     if (consent.marketing) {
       loadMarketingProviders();
     }
+
+    flushPendingEvents(consent);
   }
 
   // ===========================================================================
@@ -381,19 +698,33 @@
     }
   }
 
-  window.nedTrack = function (eventName, params) {
-    if (!eventName || typeof eventName !== "string") return;
+  function dispatchEvent(eventName, params, occurredAt) {
+    const analyticsAllowed = Boolean(currentConsent && currentConsent.analytics);
+    const marketingAllowed = Boolean(currentConsent && currentConsent.marketing);
+
+    const safeAttribution = {};
+    [
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content",
+      "initial_referrer",
+    ].forEach((key) => {
+      if (utmAttribution[key]) safeAttribution[key] = utmAttribution[key];
+    });
+    if (marketingAllowed) {
+      if (utmAttribution.gclid) safeAttribution.gclid = utmAttribution.gclid;
+      if (utmAttribution.fbclid) safeAttribution.fbclid = utmAttribution.fbclid;
+    }
 
     const enrichedParams = Object.assign(
       {
         page_path: window.location.pathname,
       },
-      utmAttribution,
+      safeAttribution,
       params || {}
     );
-
-    const analyticsAllowed = Boolean(currentConsent && currentConsent.analytics);
-    const marketingAllowed = Boolean(currentConsent && currentConsent.marketing);
 
     logDebug(`Evento "${eventName}"`, {
       params: enrichedParams,
@@ -401,13 +732,36 @@
       marketingAllowed,
     });
 
-    if (analyticsAllowed && isConfigured(NED_ANALYTICS_CONFIG.ga4MeasurementId)) {
-      window.gtag("event", eventName, enrichedParams);
+    if (analyticsAllowed) {
+      recordJourneyMilestone(eventName, params || {});
+      if (isConfigured(NED_ANALYTICS_CONFIG.ga4MeasurementId)) {
+        window.gtag("event", eventName, enrichedParams);
+      }
+      sendFirstPartyEvent(eventName, params || {}, occurredAt);
     }
 
     if (marketingAllowed) {
       sendToMeta(eventName, enrichedParams);
     }
+  }
+
+  window.nedTrack = function (eventName, params) {
+    if (!eventName || typeof eventName !== "string") return;
+
+    const occurredAt = new Date().toISOString();
+    if (currentConsent === null) {
+      if (pendingEvents.length < MAX_PENDING_EVENTS) {
+        pendingEvents.push({
+          eventName,
+          params: params || {},
+          occurredAt,
+        });
+        logDebug(`Evento "${eventName}" encolado pre-consentimiento`);
+      }
+      return;
+    }
+
+    dispatchEvent(eventName, params || {}, occurredAt);
   };
 
   // ===========================================================================
@@ -626,13 +980,13 @@
     toggleMarketingEl = document.getElementById("ned-toggle-marketing");
 
     document.getElementById("ned-cookie-accept-all").addEventListener("click", () => {
-      saveConsent({ analytics: true, marketing: true });
+      saveConsent({ analytics: true, marketing: true }, "all");
       hideBanner();
       closeModal();
     });
 
     document.getElementById("ned-cookie-reject").addEventListener("click", () => {
-      saveConsent({ analytics: false, marketing: false });
+      saveConsent({ analytics: false, marketing: false }, "essential_only");
       hideBanner();
       closeModal();
     });
@@ -656,16 +1010,19 @@
     });
 
     document.getElementById("ned-cookie-save").addEventListener("click", () => {
-      saveConsent({
-        analytics: Boolean(toggleAnalyticsEl && toggleAnalyticsEl.checked),
-        marketing: Boolean(toggleMarketingEl && toggleMarketingEl.checked),
-      });
+      saveConsent(
+        {
+          analytics: Boolean(toggleAnalyticsEl && toggleAnalyticsEl.checked),
+          marketing: Boolean(toggleMarketingEl && toggleMarketingEl.checked),
+        },
+        "custom"
+      );
       hideBanner();
       closeModal();
     });
 
     document.getElementById("ned-cookie-modal-accept-all").addEventListener("click", () => {
-      saveConsent({ analytics: true, marketing: true });
+      saveConsent({ analytics: true, marketing: true }, "all");
       hideBanner();
       closeModal();
     });
